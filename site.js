@@ -1,4 +1,4 @@
-import { games } from './data/games.js?v=5';
+import { games } from './data/games.js?v=7';
 import { studio } from './data/studio.js?v=6';
 
 const $ = (q, root = document) => root.querySelector(q);
@@ -6,7 +6,7 @@ const all = (q, root = document) => [...root.querySelectorAll(q)];
 const icon = name => `<svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#${name}"/></svg>`;
 const link = (url, text, cls = '') => `<a class="${cls}" href="${url}" target="_blank" rel="noopener noreferrer">${text}</a>`;
 const digits = n => String(n).padStart(2, '0');
-const picture = name => `assets/img/${name}.webp`;
+const picture = name => `assets/img/${name}.webp?v=7`;
 const shot = (game, i) => `${game.id}-${i+1}`;
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const hover = matchMedia('(hover: hover) and (pointer: fine)');
@@ -119,7 +119,7 @@ async function startPreview(card,g) {
   stopPreview();
   preview = card;
   video.muted = true;
-  if (!video.src) video.src = `assets/video/${g.id}-loop.mp4?v=6`;
+  if (!video.src) video.src = `assets/video/${g.id}-loop.mp4?v=7`;
   try {
     await video.play();
     if (preview!==card) return;
@@ -189,7 +189,7 @@ function openViewer(g,btn,i) {
     const v = document.createElement('video');
     v.controls = v.playsInline = true;
     v.muted=false;
-    v.src = 'assets/video/'+g.id+'-trailer.mp4?v=6';
+    v.src = 'assets/video/'+g.id+'-trailer.mp4?v=7';
     screenBox.replaceChildren(v);
     v.play().catch(()=>{if (viewer.open && v.isConnected) $('#caption').textContent='Нажмите на плеер для воспроизведения';});
   } else showShot(i ?? 0);

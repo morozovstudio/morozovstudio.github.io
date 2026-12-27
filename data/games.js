@@ -36,8 +36,8 @@ export const games = [
     rustoreStatus: 'available', rustoreLabel: 'Скачать в RuStore',
     storeNote: 'В RuStore доступна версия 1.2.2. Скриншоты сняты в ремастере.',
     privacy: 'https://ajakss001.github.io/detdom7-privacy/',
-    cover: 'detdom-3', coverSize: [1280, 720], hasTrailer: true,
-    shots: ['Спальня на втором этаже', 'Четверо друзей', 'Потревоженный в коридоре', 'Спор с существом', 'Керосинка в подвале', 'За стеной']
+    cover: 'detdom', coverSize: [1280, 720], hasTrailer: true,
+    shots: ['Коридор первого этажа', 'Четверо друзей в темноте', 'Зал ритуала в подвале', 'Спор с существом', 'Кабинет директора · 3 этаж', 'За стеной · Корпус №0']
   },
   {
     id: '2359', name: '23:59', age: '18+', genre: 'Новогодний хоррор',
@@ -54,8 +54,8 @@ export const games = [
     rustore: 'https://www.rustore.ru/catalog/app/ru.game2359.laststrike',
     rustoreStatus: 'available', rustoreLabel: 'Скачать в RuStore',
     privacy: 'https://ajakss001.github.io/2359-privacy/',
-    cover: '2359', coverSize: [1280, 960], hasTrailer: true, portrait: true,
-    shots: ['Сервированный стол', 'На площадке восьмого этажа', 'Гость в комнате', 'Застывший ужин', 'Взгляд в глазок', 'Дед Мороз у двери']
+    cover: '2359', coverSize: [1280, 720], hasTrailer: true, portrait: true,
+    shots: ['Сервированный стол', 'На площадке восьмого этажа', 'Гость в комнате', 'Застывший ужин', 'Взгляд в глазок']
   },
   {
     id: 'race', name: 'Тачка мечты', age: '12+', genre: 'Аркадные гонки',
@@ -71,8 +71,8 @@ export const games = [
     rustore: 'https://www.rustore.ru/catalog/app/ru.morozovstudio.tachkamechty',
     rustoreStatus: 'coming', rustoreLabel: 'RuStore · скоро',
     privacy: 'https://ajakss001.github.io/tachka-mechty-privacy/',
-    cover: 'race-1', coverSize: [1024, 512], hasTrailer: true,
-    shots: ['Ночной заезд', 'Гараж и улучшения', 'Переключение передач']
+    cover: 'race', coverSize: [1024, 512], hasTrailer: true,
+    shots: ['Гараж и тюнинг', 'Переключение передач', 'Автопарк · 12 машин']
   },
   {
     id: 'echo', name: 'ЭХО', age: '18+', genre: 'Психологический 3D-хоррор · ПК',
@@ -87,7 +87,7 @@ export const games = [
       'Отдельная ПК-версия — готовится эксклюзивно для Steam.'
     ],
     cover: 'echo', coverSize: [1280, 720], hasTrailer: false,
-    shots: ['Акт I · Выход в темноту', 'Главное меню · Зажигалка Zippo', 'Зал свидетелей · В темноте', 'Акт III · Силуэты в детском саду', 'Актовый зал · Пианино', 'Багровый разлом · Стена ASCII']
+    shots: ['Главное меню · Зажигалка Zippo', 'Зал свидетелей · В темноте', 'Акт III · Силуэты в детском саду', 'Актовый зал · Пианино', 'Багровый разлом · Стена ASCII']
   },
   {
     id: 'dead', name: 'Dead Perimeter', age: '18+', genre: 'Extraction-шутер / Выживание · ПК',
@@ -100,8 +100,8 @@ export const games = [
       'Больше 40 роликов открытого девлога в TikTok @deadperimeter.'
     ],
     devlog: 'https://www.tiktok.com/@deadperimeter',
-    cover: 'dead-1', coverSize: [1280, 1280], hasTrailer: true, portrait: true,
-    shots: ['Ключевой арт Dead Perimeter', 'Бой от первого лица', 'ПНВ и голографический прицел'],
+    cover: 'dead', coverSize: [1280, 720], hasTrailer: true, portrait: true,
+    shots: ['Отряд Dead Perimeter', 'Бой от первого лица', 'ПНВ и голографический прицел'],
     tracks: [{ title: 'Main Menu', file: 'main-menu' }, { title: 'Strangers', file: 'strangers' }]
   }
 ];
