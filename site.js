@@ -119,7 +119,7 @@ async function startPreview(card,g) {
   stopPreview();
   preview = card;
   video.muted = true;
-  if (!video.src) video.src = `assets/video/${g.id}-loop.mp4`;
+  if (!video.src) video.src = `assets/video/${g.id}-loop.mp4?v=6`;
   try {
     await video.play();
     if (preview!==card) return;
@@ -189,7 +189,7 @@ function openViewer(g,btn,i) {
     const v = document.createElement('video');
     v.controls = v.playsInline = true;
     v.muted=false;
-    v.src = 'assets/video/'+g.id+'-trailer.mp4';
+    v.src = 'assets/video/'+g.id+'-trailer.mp4?v=6';
     screenBox.replaceChildren(v);
     v.play().catch(()=>{if (viewer.open && v.isConnected) $('#caption').textContent='Нажмите на плеер для воспроизведения';});
   } else showShot(i ?? 0);
