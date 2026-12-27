@@ -1,5 +1,5 @@
 import { games } from './data/games.js?v=5';
-import { studio } from './data/studio.js?v=5';
+import { studio } from './data/studio.js?v=6';
 
 const $ = (q, root = document) => root.querySelector(q);
 const all = (q, root = document) => [...root.querySelectorAll(q)];
@@ -93,7 +93,7 @@ $('#story').innerHTML = `<p>${studio.intro}</p><p>${studio.process}</p><p class=
 $('#docs').insertAdjacentHTML('afterbegin',games.filter(g=>g.privacy).map(g => link(g.privacy, g.name + icon('up-right'))).join(''));
 $('#channels').innerHTML = [
   ['VK', studio.vkGroupUrl, 'Сообщество студии'],
-  ['Telegram', studio.telegram, '@NOSTYLI5T'],
+  ['Telegram', studio.telegram, 'Группа студии · @morozovnostyle'],
   ['TikTok', studio.tiktok, '@deadperimeter'],
   ['Почта', 'mailto:'+studio.email, studio.email]
 ].filter(([,url])=>url).map(([name,url,value])=>link(url,`<span>${name}</span>${value}${icon('up-right')}`)).join('');

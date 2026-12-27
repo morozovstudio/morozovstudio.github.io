@@ -2,7 +2,7 @@ export const studio = {
   name: 'Morozov Studio',
   owner: 'ИП Морозов Арсений Алексеевич',
   email: 'p.morozovi228@gmail.com',
-  telegram: 'https://t.me/NOSTYLI5T',
+  telegram: 'https://t.me/morozovnostyle',
   tiktok: 'https://www.tiktok.com/@deadperimeter',
   vkGroupUrl: 'https://vk.com/club242807287',
   players: '22 200+',
