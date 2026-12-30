@@ -1,4 +1,5 @@
 // Для включения кнопки RuStore укажите rustoreStatus: 'available' и нужную rustoreLabel.
+// Для скрытия ещё не опубликованной ссылки VK Игр укажите vkStatus: 'coming' и vkLabel: 'VK Игры · скоро'.
 // Для Steam укажите steam: 'https://store.steampowered.com/app/...' и steamStatus: 'available'.
 // Обложка и галерея хранятся в assets/img. Имена превью и трейлера зависят от id.
 export const games = [
@@ -14,15 +15,16 @@ export const games = [
       'Семь концовок, 12 улик, конструктор «Своя Ночь» и Архив.'
     ],
     vk: 'https://vk.ru/app54996612',
+    vkStatus: 'coming', vkLabel: 'VK Игры · скоро',
     rustore: 'https://www.rustore.ru/catalog/app/ru.morozovstudio.verifyalone',
-    rustoreStatus: 'coming', rustoreLabel: 'RuStore · скоро',
+    rustoreStatus: 'available', rustoreLabel: 'Скачать в RuStore',
     privacy: 'https://ajakss001.github.io/verify-alone-privacy/',
     cover: 'verify', coverSize: [1280, 720], hasTrailer: true,
     shots: ['Проверка на мониторе', 'Датчик пульса', 'Сменщик в дверях', 'Игра за Сменщика', 'Вызов из диспетчерской']
   },
   {
     id: 'detdom', name: 'Детдом №7 · Remaster v2.0', age: '16+', genre: 'Психологический хоррор от 1-го лица',
-    status: 'released', badge: 'Хит · 17 900+ игроков',
+    status: 'released', badge: 'Хит · 18 400+ игроков',
     tagline: 'Вас приехало пятеро. К утру на кассете останется один голос.',
     about: 'Пять этажей заброшенного детдома, фонарик, старая видеокамера и девять записок, разбросанных по коридорам. Когда оно тебя догонит, бежать поздно. Придётся спорить с существом и искать дыру в его доводах.',
     features: [
@@ -34,14 +36,13 @@ export const games = [
     vk: 'https://vk.ru/games/app54819558',
     rustore: 'https://www.rustore.ru/catalog/app/ru.morozovstudio.detdom7',
     rustoreStatus: 'available', rustoreLabel: 'Скачать в RuStore',
-    storeNote: 'В RuStore доступна версия 1.2.2. Скриншоты сняты в ремастере.',
     privacy: 'https://ajakss001.github.io/detdom7-privacy/',
     cover: 'detdom', coverSize: [1280, 720], hasTrailer: true,
     shots: ['Коридор первого этажа', 'Четверо друзей в темноте', 'Зал ритуала в подвале', 'Спор с существом', 'Кабинет директора · 3 этаж', 'За стеной · Корпус №0']
   },
   {
     id: '2359', name: '23:59', age: '18+', genre: 'Новогодний хоррор',
-    status: 'released', badge: 'В RuStore и VK Играх',
+    status: 'released', badge: 'В RuStore',
     tagline: '31 декабря время застыло в 23:58. В домофон звонит Дед Мороз.',
     about: 'Пять глав спуска по обычной советской панельке в застывшую новогоднюю ночь. Когда он уже внутри, нельзя бежать. Приходится закрыть глаза и слушать, как по лестнице волокут мешок.',
     features: [
@@ -51,6 +52,7 @@ export const games = [
       'Полностью бесплатная версия с поддержкой рекламы.'
     ],
     vk: 'https://vk.ru/app54985187',
+    vkStatus: 'coming', vkLabel: 'VK Игры · скоро',
     rustore: 'https://www.rustore.ru/catalog/app/ru.game2359.laststrike',
     rustoreStatus: 'available', rustoreLabel: 'Скачать в RuStore',
     privacy: 'https://ajakss001.github.io/2359-privacy/',
@@ -59,7 +61,7 @@ export const games = [
   },
   {
     id: 'race', name: 'Тачка мечты', age: '12+', genre: 'Аркадные гонки',
-    status: 'released', badge: '4 300+ игроков',
+    status: 'released', badge: '4 600+ игроков',
     tagline: 'Прокачай машину, поймай момент переключения и доберись до финиша.',
     about: 'Гонки с ручным переключением передач. Между заездами возвращайся в гараж и меняй детали. Разницу почувствуешь уже на следующем старте.',
     features: [
@@ -69,7 +71,7 @@ export const games = [
     ],
     vk: 'https://vk.ru/app54828895',
     rustore: 'https://www.rustore.ru/catalog/app/ru.morozovstudio.tachkamechty',
-    rustoreStatus: 'coming', rustoreLabel: 'RuStore · скоро',
+    rustoreStatus: 'available', rustoreLabel: 'Скачать в RuStore',
     privacy: 'https://ajakss001.github.io/tachka-mechty-privacy/',
     cover: 'race', coverSize: [1024, 512], hasTrailer: true,
     shots: ['Гараж и тюнинг', 'Переключение передач', 'Автопарк · 12 машин']

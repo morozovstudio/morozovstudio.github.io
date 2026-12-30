@@ -1,5 +1,5 @@
-import { games } from './data/games.js?v=7';
-import { studio } from './data/studio.js?v=6';
+import { games } from './data/games.js?v=8';
+import { studio } from './data/studio.js?v=8';
 
 const $ = (q, root = document) => root.querySelector(q);
 const all = (q, root = document) => [...root.querySelectorAll(q)];
@@ -42,9 +42,12 @@ function platforms(g) {
   const store = ruLive
     ? link(g.rustore, icon('ru') + g.rustoreLabel, 'button store primary')
     : `<span class="button store store--soon">${icon('ru')}${g.rustoreLabel || 'RuStore · скоро'}</span>`;
-  const vk = g.vk
-    ? link(g.vk, icon('vk') + 'Играть в VK Игры', `button store${ruLive ? '' : ' primary'}`)
-    : '';
+  const vkLive = g.vkStatus !== 'coming' && !!g.vk;
+  const vk = vkLive
+    ? link(g.vk, icon('vk') + (g.vkLabel || 'Играть в VK Игры'), `button store${ruLive ? '' : ' primary'}`)
+    : g.vkStatus === 'coming'
+      ? `<span class="button store store--soon">${icon('vk')}${g.vkLabel || 'VK Игры · скоро'}</span>`
+      : '';
   return store + vk;
 }
 
@@ -250,7 +253,7 @@ for(const button of all('[data-filter]')) button.onclick=()=>{
   for(const game of games) {
     const card=document.getElementById('game-'+game.id);
     const show = filter==='all' ||
-      (filter==='vk' && !!game.vk) ||
+      (filter==='vk' && game.vkStatus!=='coming' && !!game.vk) ||
       (filter==='rustore' && game.rustoreStatus==='available') ||
       (filter==='steam' && (!!game.steamOnly || !!game.steam)) ||
       game.status===filter;
